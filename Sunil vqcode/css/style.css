@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+   
+     font-family: "Marcellus", serif;
+}
+:root{
+    --primary-color:#AD8B3A;
+    --text-color:#000000;
+    --white-color:#fff;
+}
+ ul{
+    list-style: none;
+ }
+ a{
+    text-decoration: none;
+ }
+ .container{
+    max-width: 1793px;
+    width:100%;
+    margin: 0 auto;
+    padding-inline: 15px;
+ }
+ .mobile-navbar {
+  
+    display: none;
+}
+.header{
+    background:linear-gradient( #000000 , #5F5F5F00);
+    position: fixed;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+ header.scrolled{
+background-color: #AD8B3A;
+ }
+ .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+ }
+ .nav-links{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+ }
+ .nav-logo a img{
+    max-width: 191px;
+    width: 100%;
+ }
+ .nav-links li a {
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: var(--white-color);
+    
+     font-family: "Marcellus", serif;
+ }
+
+  .nav-links li a:hover {
+ color: var(--primary-color);
+    
+     font-family: "Marcellus", serif;
+ }
+ .login-btn{
+    padding: 11px 36px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    font-size: 1.8rem;
+    font-weight: 400;
+    border-radius: 5px;
+    border: none;
+ }
+ .hero{
+    /* height: calc(100vh - 150px); */
+    position: relative;
+    
+ }
+ .hero-content{
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+    left: 50%;
+    bottom: 10%;
+    position: absolute;
+    transform: translatex(-50% );width: 100%;
+ }
+ .hero-btn a{
+    padding: 20px 30px;
+    display: inline-block;
+    border: none;
+    border-radius: 5px;
+    margin-top: 30px;
+    font-size: 1.8rem;
+    font-family: "Marcellus", serif;
+ }
+  .hero-btn a:first-child{
+   background-color: var(--primary-color);
+   color: var(--white-color);
+   margin-right: 20px;
+ }
+  .hero-btn a:last-child{
+   background-color: var(--white-color);
+   color: var(--text-color);
+ }
+  .hero-img{
+    position: relative;
+  
+  }
+ .hero-img video{
+    min-width: 100%;
+      height: 100%;
+
+    width: 100%;
+    display: inline-block;
+    
+ }
+  .mobile-navbar{
+   opacity: 0;
+   
+  }
+  .hero-content h2{
+    font-size: 8.0rem;
+    color: var(--white-color);
+    font-weight: 400;
+       font-family: "Marcellus", serif;
+
+  }
+  .gallery  {
+    width: 100%;
+    padding-block: 92px;
+    position: relative;
+  }
+  .title{
+    font-size: 5.2rem;
+    font-weight: 400;
+    text-align: center;
+    position: relative;
+    font-family: "Marcellus", serif;
+  }
+  .title::before{
+    content: '';
+   position: absolute;
+   bottom: -10px;
+   left: 50%;
+   max-width: 100px;
+   width: 100%;
+   height: 2px;
+   transform: translateX(-50%);
+   background-color: var(--text-color);
+  }
+    .title span{
+   color:var(--primary-color);
+  }
+  .gallery-img img{
+    width: 100%;
+  }
+  .gallery .slick-list{
+    margin-inline: -9px;
+  }
+ .gallery  .slick-slide{
+    margin-inline: 9px;
+  }
+  .gallery-boxs {
+    margin-top: 54px;
+  }
+
+   .slick-dots {
+
+    bottom: -41px !important;
+   
+}
+  .slick-dots li button:before {
+   
+    width: 30px !important;
+    height: 5px !important;
+    content: '';
+    background-color: var(--primary-color);
+    border-radius: 50px;
+   
+  
+}
+.gallery-content{
+    padding-inline: 15px;
+}
+.gallery-content h4{
+     margin-top: 15px;
+     font-size: 2.0rem;
+     font-weight: 400;
+}
+.gallery-content a {
+    text-transform: capitalize;
+    color: var(--primary-color);
+    margin-block: 15px;
+    display: inline-block;
+    font-size: 1.6rem;
+}
+.gallery-item {
+    box-shadow: 0px 12px 10px rgba(0, 0, 0, 0.5);
+}
+.works{
+    background:url('../images/Group\ 1618874513\ \(1\).png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-block: 64PX;
+    height: 100vh;
+    
+}
+.works .title{
+    color: var(--white-color);
+}
+.works-item span{
+    width: 80px;
+    height: 80px;
+    background-color: var(--white-color);
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    font-size: 4.0rem;
+    position: relative;
+ 
+    z-index: 9;
+}
+.works-item span::after{
+    left: 50%;
+    width: 2px;
+    top:50%;
+    height: 150px;
+    background-color: var(--white-color);
+    content: '';
+    position: absolute;
+   z-index: -1;
+    isolation: isolate;
+   
+}
+.works-item span:nth-child(2)::after{
+  display: none;
+   
+}
+.works-item {
+    display: flex;
+    gap: 10px;
+   
+    width: 100%;
+}
+.worke-item-content h4{
+    font-size: 4.0rem;
+    color: var(--white-color);
+}
+.worke-item-content p{
+    font-size: 2.0rem;
+    color: var(--white-color);
+    max-width: 700px;
+    width: 100%;
+}
+.works-content{
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+}
+.journal{
+    padding-block: 68px;
+}
+.journal-boxs{
+    margin-top: 30px;
+    max-width: 1,620px;
+    width: 100% ;
+    margin-inline: auto;
+    
+}
+.journal-item{
+    position: relative;
+}
+.joural-content{
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+}
+.journal-img img{
+    width: 100%;
+   
+}
+.joural-btn{
+    display: flex;
+    justify-content: center;
+    margin-top: 67px;
+
+}
+.joural-btn a{
+background-color: var(--primary-color);
+padding: 10px 15px;
+display: inline-flex;
+justify-content: center;
+color: var(--white-color);
+font-size: 1.8rem;
+border-radius: 5px;
+}
+.joural-content h4{
+    font-size: 1.6rem;
+    font-family: "Marcellus", serif;
+}
+.joural-content h2{
+    font-size: 2.4rem;
+    font-family: "Marcellus", serif;
+}
+.journal-boxs{
+    display: flex;
+    gap:12px;
+    justify-content: space-between;
+}
+.joural-content{
+    color: var(--white-color);
+    display: flex;
+    flex-direction: column  ;
+    gap:20px;
+}
+.joural-content a {
+    color: var(--primary-color);
+    display: inline-block;
+    padding-bottom: 30px;
+    font-size: 1.6rem;
+}
+.gallery .slick-dots li {
+  
+    margin: 0 11px!important;
+ 
+}
